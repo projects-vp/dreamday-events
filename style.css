@@ -1,0 +1,315 @@
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+p a {
+  text-decoration: none;
+  color: #9f7ab0;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0 auto;
+  padding: 0;
+}
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.logo a {
+  text-decoration: none;
+  color: #9f7ab0;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+header {
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 0px 16px;
+}
+.navi li,
+.navi ul {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+.navi li {
+  display: inline-block;
+  padding: 8px 15px;
+  font-size: 0.9rem;
+}
+.navi li a {
+  text-decoration: none;
+  color: #2c2533;
+  padding: 10px 0px;
+}
+.navi li:hover a {
+  border-bottom: 1px solid #9f7ab0;
+}
+.navi {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0px;
+}
+.spalten-bild-text,
+.spalten-text-bild,
+.spalten-text,
+footer .container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+.spalten-bild-text,
+.spalten-text-bild,
+.spalten-text,
+footer .container,
+.spalten-text,
+#anfahrt .container {
+  padding: 0 30px;
+}
+.navi {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+section {
+  padding: 60px 0px;
+}
+p {
+  color: #2c2533;
+}
+.text p,
+.spalten-text p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+.hg-1 {
+  background-color: #faf6fd;
+}
+.hg-2 {
+  background-color: #fff;
+}
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 0;
+  text-shadow: 2px 3px 5px #2c2533;
+  font-weight: 500;
+}
+.untertitel {
+  font-size: 1.5rem;
+  text-shadow: 2px 3px 5px #2c2533;
+}
+h2,
+h3 {
+  color: #9f7ab0;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+h3 {
+  font-size: 1.5rem;
+}
+#willkommen {
+  height: 90vh;
+  background: url("./images/titel-lila.jpg");
+  position: relative;
+  background-position: top;
+  background-size: cover;
+  color: #fff;
+  background-attachment: fixed;
+  padding-top: 140px;
+}
+.overlay {
+  background-color: rgba(46, 28, 53, 0.454);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+.overlay p {
+  color: #fff;
+  padding-bottom: 30px;
+}
+.pfeil img {
+  width: 40px;
+}
+.spalten-text-bild .text,
+.spalten-text-bild .bild,
+.spalten-bild-text .text,
+.spalten-bild-text .bild,
+.spalten-text div {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+.spalten-text-bild .text,
+.spalten-bild-text .text {
+  padding: 80px 0;
+}
+.spalten-text-bild .text,
+.spalten-bild-text .text {
+  width: calc(50% - 160px);
+}
+.spalten-bild-text,
+.spalten-text-bild {
+  padding-bottom: 80px;
+}
+.text h3 {
+  margin-bottom: 0px;
+}
+#ueber {
+  padding-bottom: 0px;
+}
+.bild,
+.karte img {
+  overflow: hidden;
+  height: calc(50% / 16 * 9);
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 18px 50px -10px;
+}
+.bild img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.spalten-text-bild .text,
+.spalten-bild-text .text {
+  justify-content: center;
+}
+
+#anfahrt {
+  padding-bottom: 80px;
+}
+.karte {
+  max-height: 350px;
+}
+#leistungen {
+  padding-bottom: 0px;
+}
+form {
+  width: 100%;
+  max-width: 100%;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+}
+label {
+  font-size: 1rem;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #a9a9a9;
+  font-size: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+input[type="submit"] {
+  background-color: #9f7ab0;
+  border: 0px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+input[type="submit"]:hover {
+  background-color: #81628f;
+  transition: 0.2s ease-in-out;
+}
+input.button {
+  color: #fff;
+}
+footer {
+  background-color: #4a4058;
+  padding: 25px 0px;
+}
+.fb {
+  width: 25px;
+  height: 25px;
+}
+.fb img {
+  width: 100%;
+  height: 100%;
+}
+/* Responsive Anpassung */
+
+@media screen and (max-width: 1000px) {
+  .spalten-bild-text,
+  .spalten-text-bild,
+  .spalten-text,
+  footer .container,
+  .spalten-text,
+  #anfahrt .container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+  .spalten-text-bild .text,
+  .spalten-text-bild .bild,
+  .spalten-bild-text .text,
+  .spalten-bild-text .bild,
+  .spalten-text div,
+  #anfahrt .container {
+    width: 100%;
+    max-width: 100%;
+  }
+  .spalten-bild-text .bild {
+    order: 2;
+  }
+  .container {
+    margin: 0 40px;
+  }
+  #anfahrt .container {
+    width: calc(100% - 80px);
+    justify-content: center;
+  }
+  .navi {
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+  .navi li {
+    display: block;
+    text-align: center;
+  }
+  header {
+    position: relative;
+  }
+  #willkommen {
+    background-attachment: unset;
+    padding-top: 80px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .spalten-text-bild .text,
+  .spalten-bild-text .text,
+  #anfahrt .container {
+    padding: 30px 0;
+  }
+  h1 {
+    font-size: 2.3rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+}
